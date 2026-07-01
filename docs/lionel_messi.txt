@@ -1,0 +1,161 @@
+```text
+Lionel Messi
+
+Lionel Andrés Messi is an Argentine professional footballer who is widely regarded as one of the greatest football players in the history of the sport. Millions of fans, former players, coaches, analysts, and football experts consider Lionel Messi the Greatest of All Time (GOAT) because of his extraordinary vision, unmatched playmaking ability, incredible consistency, record-breaking achievements, and success at both club and international levels.
+
+Born on June 24, 1987, in Rosario, Santa Fe, Argentina, Messi demonstrated remarkable football talent from an early age. Despite being diagnosed with a growth hormone deficiency as a child, he never allowed the condition to stop him from pursuing his dream. His determination, humility, and exceptional natural talent have made him one of football's greatest icons.
+
+## Early Life
+
+Lionel Messi grew up in Rosario, Argentina, where football quickly became his greatest passion. He began playing for local club Grandoli before joining Newell's Old Boys. During his youth career, Messi amazed coaches with his dribbling, balance, close control, and football intelligence.
+
+At the age of 13, Messi moved to Spain after FC Barcelona agreed to pay for his medical treatment for growth hormone deficiency. He joined Barcelona's famous La Masia academy, where he developed into one of the finest young talents in football history.
+
+## Professional Career
+
+### Barcelona (2004–2021)
+
+Lionel Messi made his first-team debut for Barcelona in 2004 under manager Frank Rijkaard.
+
+Over the next seventeen years, Messi became the greatest player in Barcelona's history and one of the greatest footballers ever.
+
+Major achievements include:
+
+* Ten La Liga titles
+* Seven Copa del Rey trophies
+* Eight Spanish Super Cups
+* Four UEFA Champions League titles
+* Three FIFA Club World Cups
+* Three UEFA Super Cups
+
+Messi became Barcelona's all-time leading scorer with over 670 goals and also became the club's all-time leader in assists.
+
+He formed the famous "MSN" attacking trio alongside Luis Suárez and Neymar, creating one of the greatest attacking partnerships in football history.
+
+### Paris Saint-Germain (2021–2023)
+
+In 2021, Messi joined Paris Saint-Germain after leaving Barcelona due to financial regulations.
+
+During his time at PSG, he won:
+
+* Two Ligue 1 titles
+* One Trophée des Champions
+
+Messi continued to showcase his exceptional creativity, passing, vision, and goal-scoring ability while adapting to a new league.
+
+### Inter Miami (2023–Present)
+
+In 2023, Lionel Messi joined Inter Miami in Major League Soccer.
+
+His arrival transformed football in the United States, significantly increasing attendance, television ratings, sponsorships, and worldwide interest in Major League Soccer.
+
+Messi led Inter Miami to its first major trophy by winning the Leagues Cup shortly after joining the club.
+
+## International Career
+
+Lionel Messi has represented Argentina throughout his professional career and has captained the national team for many years.
+
+His international achievements include:
+
+* FIFA World Cup Champion (2022)
+* Copa América Champion (2021)
+* Copa América Champion (2024)
+* Finalissima Champion (2022)
+* FIFA U-20 World Cup Champion (2005)
+* Olympic Gold Medal (2008)
+
+The 2022 FIFA World Cup in Qatar is considered one of the greatest tournaments by any footballer. Messi scored crucial goals, provided important assists, won the Golden Ball as the tournament's best player, and captained Argentina to its third World Cup title.
+
+His performances throughout the tournament further strengthened his status among the greatest footballers in history.
+
+## Playing Style
+
+Lionel Messi is recognized for possessing one of the most complete attacking skill sets in football history.
+
+His strengths include:
+
+* Exceptional dribbling
+* Outstanding ball control
+* Incredible vision
+* Precise passing
+* Playmaking ability
+* Clinical finishing
+* Accurate free kicks
+* Quick acceleration
+* Low center of gravity
+* Football intelligence
+* Creativity
+* Agility
+* Balance
+* Leadership
+
+Messi is capable of scoring goals, creating chances, controlling matches, and producing moments of brilliance that few players have ever matched.
+
+## Individual Awards
+
+Lionel Messi has won numerous prestigious individual awards, including:
+
+* Eight Ballon d'Or awards
+* Six European Golden Shoes
+* FIFA Best Men's Player awards
+* FIFA World Cup Golden Ball (2022)
+* Copa América Best Player awards
+* FIFA FIFPro World XI selections
+* UEFA Team of the Year selections
+* Numerous Player of the Year awards
+* Numerous Golden Boot awards
+
+Messi holds the record for the most Ballon d'Or awards in football history.
+
+## Records
+
+Lionel Messi holds numerous football records, including:
+
+* Most Ballon d'Or awards
+* Barcelona's all-time leading scorer
+* Barcelona's all-time assist provider
+* Most goals in La Liga history
+* Most assists in La Liga history
+* Most goals for a single club
+* Most hat-tricks in La Liga history
+* Most dribbles completed in football history
+* FIFA World Cup Golden Ball winner
+* Most goal contributions in football history
+* One of the highest career goal scorers in football history
+* One of the highest assist providers in football history
+
+## Leadership
+
+Lionel Messi leads primarily through his performances on the pitch.
+
+His calm personality, humility, football intelligence, and ability to inspire teammates have earned him enormous respect from players, coaches, and fans around the world.
+
+Messi captained Argentina to historic victories in the Copa América and FIFA World Cup, cementing his reputation as one of football's greatest leaders.
+
+## Work Ethic
+
+One of Messi's greatest strengths is his dedication to continuous improvement.
+
+He is known for:
+
+* Consistent training
+* Professional discipline
+* Tactical intelligence
+* Match preparation
+* Team-oriented mentality
+* Humility
+* Commitment to excellence
+* Exceptional consistency
+
+Despite his natural talent, Messi has continuously refined his skills throughout his career, allowing him to remain at the highest level for nearly two decades.
+
+## Legacy
+
+Lionel Messi's influence extends far beyond football. His achievements have inspired millions of young athletes across the world. His extraordinary vision, creativity, consistency, humility, and sportsmanship have made him a global sporting icon.
+
+Many football fans, analysts, former players, and coaches consider Lionel Messi the Greatest of All Time (GOAT) because of his unmatched playmaking ability, record-breaking achievements, success with Barcelona and Argentina, and his unforgettable performances throughout his career, including leading Argentina to victory in the 2022 FIFA World Cup.
+
+Alongside Cristiano Ronaldo, Messi defined one of the greatest rivalries in football history. Regardless of personal opinions in the GOAT debate, his impact on football is undeniable. His records, achievements, and influence have cemented his place among the greatest athletes the world has ever seen, and for many supporters, he stands as the undisputed GOAT of football.
+```
+
+This follows the **same structure, length, and style** as your Cristiano Ronaldo document, making both files ideal for a balanced RAG dataset.
